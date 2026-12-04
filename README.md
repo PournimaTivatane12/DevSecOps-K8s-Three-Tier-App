@@ -139,7 +139,7 @@ Contributions, suggestions, and feedback are welcome. Feel free to fork this rep
 Want to contribute? Follow the contribution guidelines. PRs are welcome!
 
 **📄 License**
-This project is licensed under MIT License. See the LICENSE file for details.
+This project is licensed under Apache License. See the LICENSE file for details.
 
 **📬 Contact**
 *For questions or discussions, open an Issue or connect via LinkedIn.*
